@@ -263,18 +263,26 @@ python get_metrics.py --name <nombre_experimento> --timestamp 2026-02-16_102638
 **Ejemplo de salida:**
 ```
 ============================================================
-📊 INFORME FINAL DEL EXPERIMENTO: cocina_test
+📊 INFORME FINAL DEL EXPERIMENTO: botas_downscaled
 ============================================================
 👀 CALIDAD VISUAL (NERFSTUDIO)
-   🔹 PSNR  : 24.51 dB
-   🔹 SSIM  : 0.8123
-   🔹 LPIPS : 0.1587
+   🔹 PSNR  : 24.73 dB
+   🔹 SSIM  : 0.7671
+   🔹 LPIPS : 0.0777
 ------------------------------------------------------------
 ⚙️  EFICIENCIA Y ROBUSTEZ (JETSON COLMAP)
-   ⏱️  Tiempo Procesado (Jetson) : 12m 34s
-   📸 Imágenes Entrada          : 300
-   ✅ Imágenes Registradas      : 287
-   📉 Tasa de Éxito             : 95.67%
+   📂 Datos origen              : 2026-02-26_09-46-06
+   ⏱️  Tiempo Procesado (Jetson) : 11m 15s
+   📸 Imágenes Entrada          : 317
+   ✅ Imágenes Registradas      : 317
+   📉 Tasa de Éxito             : 100.00%
+------------------------------------------------------------
+📐 DISTRIBUCIÓN DEL DATASET (splits de entrenamiento)
+   🔢 Total frames registrados : 317
+   🟢 Train                    : 285
+   🟡 Val  (= Test en ns)      : 32
+   🔵 Test                     : 32
+   ⚙️  Eval mode               : fraction (90% / 10%)
 ============================================================
 ```
 
